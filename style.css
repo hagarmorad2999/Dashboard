@@ -1,0 +1,472 @@
+*{
+margin: 0;
+padding: 0;
+color: white;
+font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+}
+
+body{
+
+    background-color: #001;
+    display: flex;
+
+}
+
+/* menue */
+
+.menue{
+    background-color:#123;
+    width: 70px;
+    height:100vh;
+    position: relative;
+    font-size: large;
+    overflow: hidden;
+    transition:.9s ease all;
+}
+.menue:hover{
+
+width: 260px;
+transition:1.5s ease all;
+
+}
+.menue .profile{
+/* display: flex;
+justify-content: center; */
+margin-left: -9px;
+/*في نظام الـ Flexbox، كل عنصر عنده القدرة إنه:
+يكبر (flex-grow)
+ينكمش (flex-shrink)
+أو يفضل بحجمه الأساسي (flex-basis)  */
+
+/*   الخاصيه دي بتخلي ميحصلش عندي اي انكماش في الصوره مهما صغر الكونتينر اللي بيحتويها*/
+flex-shrink: 0;
+}
+
+.menue .profile img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;  
+    
+}
+.name{
+
+   margin-left: -9px; 
+}
+.menue ul li a  {
+
+padding: 5px;
+display: block;
+padding: 15px;
+margin: 7px;
+display:flex;
+align-items: center;
+gap:40px;
+
+}
+
+.first {
+background-color:#ffffff55;
+ cursor: pointer;
+    
+    }
+
+.back-ground:hover {
+     background-color:#ffffff55;
+     border-radius: 7px;
+     cursor: pointer;
+
+    }
+
+.menue ul{
+ list-style: none;   
+}
+
+.log-out{
+
+background-color: crimson;
+position: absolute;
+bottom: 0%;
+width: 100%;
+cursor: pointer;
+
+}
+
+
+/* content */
+
+.content{
+    height: 100vh;
+    width: 100%;
+}
+
+
+
+.content .title{
+
+background-color:blue;
+justify-content: space-between;
+display: flex;
+align-items: center;
+padding:10px;
+border-radius:7px ;
+margin: 10px  ;
+font-size: large;
+}
+
+.boxes{
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+/*  عشان ال  responsive */
+flex-wrap: wrap;
+gap: 10px;
+margin: 10px;
+
+}
+
+.boxes .box{
+background-color: #123;
+/*  استخدمتها هنا مكان ال  width */
+flex-basis:150px ;
+height: 150px ;
+display: flex;
+align-items: center;
+justify-content:space-around;
+/*   لو نسيت بتعمل اي الغيها واشوف التاثير  */
+flex-grow: 1;
+border-radius: 7px;
+font-size: large;
+}
+
+.boxes .box:hover{
+background-color: #ffffff55;
+cursor: pointer;
+
+    }
+
+.boxes .box p{
+text-align: center;
+padding-top: 7px ;
+}
+
+.boxes .box i{
+    font-size:30px
+    }
+
+table{
+
+width: 100%;
+text-align: center;
+font-size: large;
+border-spacing: 8px;
+
+    }
+
+table tr th{
+
+  background-color:blue ; 
+  padding: 10px; 
+  border-radius: 7px;
+}
+
+table tr td{
+
+    background-color:#123 ;
+    border-radius: 7px;
+    padding: 10px;
+}
+table tr td:hover{
+background-color: #ffffff55;
+}
+.price{
+
+background-color:green;
+padding: 5px;
+border-radius: 5px;
+
+}
+.count{
+
+    background-color:gold;
+    padding: 5px;
+    border-radius: 5px; 
+    color: black;  
+}
+.title i{
+
+    font-size:20px
+
+}
+.bold{
+    font-weight: bold;
+}
+.product{
+
+    background-color:blue;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding:10px;
+    border-radius:7px ;
+    margin: 10px  ;
+ margin-top: 20px;
+    font-size: large;
+
+}
+
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: white;
+}
+
+body{
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+    background-color: #001;
+}
+
+/* ================= Sidebar ================= */
+
+.menue{
+    background-color: #123;
+    width: 70px; /* default small width */
+    transition: width 0.5s ease;
+    overflow: hidden;
+    font-size: large;
+    height: 100vh;
+}
+
+.menue:hover{
+    width: 260px;
+}
+
+.menue ul{
+    list-style: none;
+    padding: 0;
+}
+
+.menue li{
+    width: 100%;
+}
+
+.menue a{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+.profile img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.name{
+    white-space: nowrap;
+}
+
+.first, .back-ground:hover{
+    background-color: #ffffff33;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.log-out{
+    background-color: crimson;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+/* ================= Content ================= */
+
+.content{
+    flex: 1;
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.title, .product{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.title{
+    background-color: blue;
+}
+
+.product{
+    background-color: blue;
+}
+
+/* ================= Boxes ================= */
+
+.boxes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.box{
+    flex: 1 1 150px; /* grow, shrink, base width */
+    min-width: 120px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 7px;
+    background-color: #123;
+    transition: 0.3s;
+
+}
+
+.box:hover{
+    background-color: #ffffff33;
+}
+
+.box i{
+    font-size: 30px;
+}
+
+.box p{
+    text-align: center;
+}
+
+/* ================= Table ================= */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td{
+    padding: 10px;
+    text-align: center;
+    border-radius: 7px;
+    margin-bottom: 10px;
+
+}
+
+th{
+    background-color: blue;
+}
+
+td{
+    background-color: #123;
+}
+
+td:hover{
+    background-color: #ffffff33;
+}
+
+.price{
+    background-color: green;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.count{
+    background-color: gold;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+}
+
+/* ================= Responsive ================= */
+
+/* Tablet */
+@media (max-width: 992px){
+    .boxes{
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+
+    .box{
+        flex: 1 1 45%;
+    }
+
+    .product{
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px){
+    body{
+        flex-direction: column;
+    }
+
+    .menue{
+        width: 100%;
+        height: auto;
+    }
+
+    .menue ul{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+        justify-content: center;
+    }
+
+    .menue a{
+        flex-direction: column;
+        align-items: center;
+        padding: 8px;
+        gap: 5px;
+    }
+
+    .boxes{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .product{
+        flex-direction: column;
+    }
+
+    table{
+        font-size: 14px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px){
+    .box{
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 10px;
+    }
+
+    .box i{
+        margin-bottom: 10px;
+    }
+
+    th, td{
+        padding: 6px;
+        font-size: 12px;
+    }
+}
